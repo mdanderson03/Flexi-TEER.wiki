@@ -2,7 +2,7 @@
 
 An Arduino was used as the microcontroller for the device, a AD9388 breakout board to generate a square wave
 
-[](pic block diagram 2_4_22.png)
+![](https://github.com/mdanderson03/Felxi-TEER/blob/a8180ff10d59176509fcf7b020c0db10973afe2a/pic%20block%20diagram%202_4_22.png)
 
 
 
