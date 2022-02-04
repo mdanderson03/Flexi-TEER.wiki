@@ -6,7 +6,7 @@ Looking at the block diagram we can see that An Arduino was used as the microcon
 
 Lets take a look at the overall schematic
 
-![](https://github.com/mdanderson03/Felxi-TEER/blob/d7a1f15683a128336c1394813fccbe4f3abdf2d7/Schematic_Flexi-TEER_2022-02-04.pdf)
+![](https://github.com/mdanderson03/Felxi-TEER/blob/416ecc3d9fdce202fd235cda846522de871f1a1b/Schematic_Flexi-TEER_2022-02-04.png)
 
 
 
