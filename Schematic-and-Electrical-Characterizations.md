@@ -4,5 +4,9 @@
 
 Looking at the block diagram we can see that An Arduino was used as the microcontroller for the device. A AD9388 breakout board generates a square wave timing wave that goes between V and 0 volts. An H-Bridge made from single throw dual throw (SPDT) switches allows it to be made into an AC wave at the same freq, but between +-V Volts. A constant current chip forces the current in that AC wave to be locked into a small value (20uA). The voltage difference over the cells then goes into a high input impedance diff amp. Since the incoming signal is +-V_diff, it would generate an AC output which is then hard to read off. So inside that block are two more SPDT switches to flip what input what end goes to so that the high V is always in the same input which effectively makes the diff amp output a DC signal. This signal then goes into a 16bit ADC which can be read off onto the Arduino. 
 
+Lets take a look at the overall schematic
+
+![](https://github.com/mdanderson03/Felxi-TEER/blob/d7a1f15683a128336c1394813fccbe4f3abdf2d7/Schematic_Flexi-TEER_2022-02-04.pdf)
+
 
 
