@@ -12,8 +12,10 @@ So we replace tight junctions with open circuits and given gaps restrict the rat
 
 **Ohm’s Law**
 1. 𝑉=𝐼∗𝑅
+
 **Parallel Resistance Equivalency**
 2. 𝑅_𝑒𝑞=1/(1/𝑅_1 +1/𝑅_2 +1/𝑅_3 +…𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑔𝑎𝑝𝑠)
+
 3. 𝑅_1≈𝑅_2≈𝑅_3≈𝑅_𝐺
 4. 𝑅_𝑒𝑞=1/(1/𝑅_𝐺 ∗𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑔𝑎𝑝𝑠)=𝑅_𝐺/𝑁_𝐺 
 5. 𝑋=𝑁_𝑇𝐽+𝑁_𝐺→𝑁_𝐺=𝑋−𝑁_𝑇𝐽
