@@ -1,3 +1,5 @@
+Here is a complete version of this theory: [documentation](file:///C:/Users/mike/Documents/GitHub/Felxi-TEER/docs/_build/html/index.html)
+
 ![](https://github.com/mdanderson03/Felxi-TEER/blob/11124297eae28fc72f78af3b5448df1af65e0caa/passive%20diffusion.png)
 
 The typical use of TEER is with transwells. In these, monolayers of cells are formed and ions can passively diffuse through the gaps between cells. 
