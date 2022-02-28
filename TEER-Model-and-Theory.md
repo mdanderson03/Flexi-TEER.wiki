@@ -1,4 +1,4 @@
-Here is a complete version of this theory: <file:///C:/Users/mike/Documents/GitHub/Felxi-TEER/docs/_build/html/index.html>
+
 
 ![](https://github.com/mdanderson03/Felxi-TEER/blob/11124297eae28fc72f78af3b5448df1af65e0caa/passive%20diffusion.png)
 
